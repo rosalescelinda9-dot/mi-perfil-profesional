@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil Profesional | Carmen Celinda Muñoz Rosales</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F7F2E9;
+            color: #333333;
+            line-height: 1.7;
+        }
+
+        h1, h2 {
+            font-family: Georgia, serif;
+            color: #39463D;
+        }
+
+        /* MENU DE NAVEGACION */
+        nav {
+            background-color: #39463D;
+            padding: 16px 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin: 5px 10px;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #F1E1DD;
+        }
+
+        /* CURRICULUM VITAE */
+        .curriculum-pdf {
+            width: 100%;
+            padding: 40px 20px;
+            background-color: #F7F2E9;
+            text-align: center;
+            scroll-margin-top: 75px;
+        }
+
+        .curriculum-pdf h2 {
+            color: #39463D;
+            margin: 0 0 25px;
+            border-bottom: none;
+        }
+
+        .cv-imagen {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .cv-imagen img {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 25px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+        }
+
+        /* ENCABEZADO PERSONAL */
+        .encabezado {
+            text-align: center;
+            padding: 75px 20px;
+            background-color: #E8EDE5;
+        }
+
+        .encabezado h1 {
+            font-size: 40px;
+            margin: 15px 0;
+        }
+
+        .encabezado p {
+            color: #555555;
+        }
+
+        .subtitulo {
+            color: #879B83 !important;
+            letter-spacing: 4px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        main {
+            max-width: 950px;
+            margin: 45px auto;
+            padding: 0 25px;
+        }
+
+        main section {
+            background-color: white;
+            padding: 35px;
+            margin-bottom: 28px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+            scroll-margin-top: 85px;
+        }
+
+        main section h2 {
+            font-family: Georgia, serif;
+            color: #39463D;
+            border-bottom: 2px solid #E8EDE5;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #687B68;
+            font-size: 16px;
+            margin-bottom: 3px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        /* BOTONES */
+        .boton {
+            display: inline-block;
+            background-color: #39463D;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .boton:hover {
+            background-color: #879B83;
+        }
+
+        /* PIE DE PAGINA */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #39463D;
+            color: white;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* ADAPTACION A CELULARES */
+        @media (max-width: 700px) {
+            nav {
+                padding: 10px 5px;
+            }
+
+            nav a {
+                margin: 4px 6px;
+                font-size: 12px;
+            }
+
+            .curriculum-pdf {
+                padding: 25px 12px;
+            }
+
+            .cv-imagen {
+                width: 100%;
+            }
+
+            .encabezado {
+                padding: 50px 20px;
+            }
+
+            .encabezado h1 {
+                font-size: 30px;
+            }
+
+            main {
+                margin: 25px auto;
+                padding: 0 15px;
+            }
+
+            main section {
+                padding: 25px;
+            }
+        }
+
+        /* IMPRESION DEL CURRICULUM */
+        @media print {
+            body {
+                background: white;
+            }
+
+            nav,
+            .encabezado,
+            main,
+            footer {
+                display: none;
+            }
+
+            .curriculum-pdf {
+                padding: 0;
+                margin: 0;
+                background: white;
+            }
+
+            .cv-imagen {
+                max-width: 100%;
+            }
+
+            .cv-imagen img {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU DE NAVEGACION -->
+    <nav>
+        <a href="#curriculum">Mi CV</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#formacion">Formación</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- CURRICULUM VITAE -->
+    <section id="curriculum" class="curriculum-pdf">
+
+        <h2>Mi currículum vitae</h2>
+
+        <div class="cv-imagen">
+            <img
+                src="cv.png"
+                alt="Currículum Vitae de Carmen Celinda Muñoz Rosales">
+        </div>
+
+    </section>
+
+    <!-- PRESENTACION PERSONAL -->
+    <header class="encabezado">
+
+        <p class="subtitulo">CONOCE MÁS SOBRE MÍ</p>
+
+        <h1>Carmen Celinda Muñoz Rosales</h1>
+
+        <p>
+            Perito Contador | Estudiante de Auditoría y Contaduría Pública
+        </p>
+
+        <p>Guatemala, Guatemala</p>
+
+    </header>
+
+    <!-- INFORMACION PROFESIONAL -->
+    <main>
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi">
+
+            <h2>Sobre mí</h2>
+
+            <p>
+                Soy una persona proactiva y responsable, con buenas
+                relaciones interpersonales. Busco oportunidades que
+                me permitan poner en práctica mis conocimientos,
+                asumir nuevos retos y continuar creciendo tanto
+                personal como profesionalmente.
+            </p>
+
+        </section>
+
+        <!-- FORMACION ACADEMICA -->
+        <section id="formacion">
+
+            <h2>Formación académica</h2>
+
+            <h3>Universidad Da Vinci de Guatemala</h3>
+            <p>Licenciatura en Auditoría y Contaduría Pública</p>
+            <p>Actualmente en curso</p>
+
+            <h3>Colegio Centro Estudiantil Fénix</h3>
+            <p>Perito Contador con Orientación en Computación</p>
+            <p>2020 - 2025</p>
+
+        </section>
+
+        <!-- EXPERIENCIA PROFESIONAL -->
+        <section id="experiencia">
+
+            <h2>Experiencia profesional</h2>
+
+            <h3>Hospital General San Juan de Dios</h3>
+            <p>Pasantía de Contadora | Octubre - Noviembre 2025</p>
+
+            <p>
+                Durante mis prácticas tuve la oportunidad de
+                desarrollar conocimientos en el área
+                contable y administrativa, apoyando en diferentes
+                procesos y actividades.
+            </p>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+
+            <h2>Habilidades y conocimientos</h2>
+
+            <ul>
+                <li>Microsoft Excel</li>
+                <li>Microsoft Word</li>
+                <li>Microsoft PowerPoint</li>
+                <li>Microsoft Access</li>
+                <li>Trabajo en equipo</li>
+                <li>Facilidad de aprendizaje</li>
+            </ul>
+
+        </section>
+
+        <!-- CURSOS Y ACTIVIDADES -->
+        <section id="cursos">
+
+            <h2>Cursos y actividades</h2>
+
+            <h3>Summit UDV 2026</h3>
+
+            <p>
+                Participación en actividad académica con el tema:
+                Innovar, Liderar y Competir en Tiempos de Riesgo Global.
+            </p>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>Correo electrónico: rosalescelinda9@gmail.com</p>
+            <p>Teléfono: 3069-8351</p>
+            <p>Ubicación: Guatemala, Guatemala</p>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <p> 2026 | Perfil profesional</p>
+        <p>Evaluación final</p>
+        <p> 202604706 | Carmen Celinda Muñoz Rosales </p>
+       
+
+    </footer>
+
+</body>
+</html>
